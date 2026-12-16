@@ -3,7 +3,7 @@ name: compact unit direction codec
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [idric-embedded]
   workflow_dispatch:
 
 permissions:
